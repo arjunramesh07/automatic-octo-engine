@@ -4,11 +4,11 @@ class grade{
         Scanner sc = new Scanner(System.in);
         int mark = sc.nextInt();
 
-        if(mark >= 35){
+        if(mark >= 50){
             System.out.println("Pass");
         }
         else{
-            System.out.println("Fail");
+            System.out.println("Failed");
         }
         sc.close();
     }
